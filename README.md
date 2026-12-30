@@ -85,7 +85,7 @@ Found a bug? Have a feature in mind? 🤔 Feel free to raise an issue or suggest
 3. Provide a clear description of the bug or feature request.
 4. If applicable, include screenshots or steps to reproduce the issue.
 
-Your feedback is valuable and helps make this project better for everyone. Thank you for contributing!
+Your feedback is valuable and helps make this project better for everyone. Thank you!
 
 ---
 
@@ -99,14 +99,12 @@ Your feedback is valuable and helps make this project better for everyone. Thank
 
 ## 📧 Contact Me
 
-- 💼 [Portfolio Website](https://sumanthsamala.com)
-- 📧 Email: [chintusamala96@gmail.com](mailto:chintusamala96@gmail.com)
+- 💼 [Portfolio Website](https://shakeelportfolio.aiworkhub.online/)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/shaik-mohammad-shakeel-ba5a771b1/)
+- 🧑‍💻 [GitHub](https://github.com/Shakeel827)
 
 ---
 
 ## 📜 License
 
 This project is licensed under the MIT License. Feel free to use it, modify it, and share it! 🌈
-
----
